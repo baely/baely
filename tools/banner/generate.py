@@ -24,7 +24,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 SCRIPT_DIR = Path(__file__).resolve().parent
 
 # house-style tokens (public: baely/slop house-style/house.css)
-FONTS = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+FONTS = "https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=JetBrains+Mono:wght@400;500;700&display=swap"
 THEMES = {
     "light": {"text": "#131316", "text2": "#55555e"},
     "dark": {"text": "#f2f2f4", "text2": "#a3a3ad"},
@@ -39,8 +39,8 @@ PAGE = """<meta charset="utf-8">
     background: transparent;
   }}
   h1 {{
-    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
-    font-weight: 800; letter-spacing: -0.03em; line-height: 1.1;
+    font-family: 'Alfa Slab One', Georgia, serif;
+    font-weight: 400; letter-spacing: -0.01em; line-height: 1.1;
     font-size: {heading_size}px; color: {text};
   }}
   .detail {{
